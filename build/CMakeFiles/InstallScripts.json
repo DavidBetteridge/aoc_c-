@@ -1,7 +1,7 @@
 {
 	"InstallScripts" : 
 	[
-		"/Users/davidbetteridge/helloworld/build/cmake_install.cmake"
+		"/Users/davidbetteridge/aoc_c++/build/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

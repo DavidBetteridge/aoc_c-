@@ -14,7 +14,7 @@ void mapInPlace(std::vector<int> *input, std::function<int(int value)> func)
 
 int Exercise1::part1(std::string filename)
 {
-    std::ifstream file("/Users/davidbetteridge/helloworld/problem1.txt");
+    std::ifstream file(filename);
     if (!file.is_open())
     {
         std::cerr << "Error: Could not open file." << std::endl;
@@ -53,7 +53,7 @@ int Exercise1::part1(std::string filename)
 
 int Exercise1::part2(std::string filename)
 {
-    std::ifstream file("/Users/davidbetteridge/helloworld/problem1.txt");
+    std::ifstream file(filename);
     if (!file.is_open())
     {
         std::cerr << "Error: Could not open file." << std::endl;

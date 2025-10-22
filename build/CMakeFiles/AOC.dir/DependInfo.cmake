@@ -8,9 +8,9 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/Users/davidbetteridge/helloworld/exercise1.cpp" "CMakeFiles/AOC.dir/exercise1.cpp.o" "gcc" "CMakeFiles/AOC.dir/exercise1.cpp.o.d"
-  "/Users/davidbetteridge/helloworld/exercise2.cpp" "CMakeFiles/AOC.dir/exercise2.cpp.o" "gcc" "CMakeFiles/AOC.dir/exercise2.cpp.o.d"
-  "/Users/davidbetteridge/helloworld/main.cpp" "CMakeFiles/AOC.dir/main.cpp.o" "gcc" "CMakeFiles/AOC.dir/main.cpp.o.d"
+  "/Users/davidbetteridge/aoc_c++/exercise1.cpp" "CMakeFiles/AOC.dir/exercise1.cpp.o" "gcc" "CMakeFiles/AOC.dir/exercise1.cpp.o.d"
+  "/Users/davidbetteridge/aoc_c++/exercise2.cpp" "CMakeFiles/AOC.dir/exercise2.cpp.o" "gcc" "CMakeFiles/AOC.dir/exercise2.cpp.o.d"
+  "/Users/davidbetteridge/aoc_c++/main.cpp" "CMakeFiles/AOC.dir/main.cpp.o" "gcc" "CMakeFiles/AOC.dir/main.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

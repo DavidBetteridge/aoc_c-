@@ -11,7 +11,7 @@ int sgn(int value)
 }
 
 int Exercise2::part1(std::string filename) {
-    std::ifstream file("/Users/davidbetteridge/helloworld/problem2.txt");
+    std::ifstream file(filename);
     if (!file.is_open()) 
     {
         std::cerr << "Error: Could not open file." << std::endl;
@@ -64,7 +64,7 @@ int Exercise2::part1(std::string filename) {
 
 
 int Exercise2::part2(std::string filename) {
-    std::ifstream file("/Users/davidbetteridge/helloworld/problem2.txt");
+    std::ifstream file(filename);
     if (!file.is_open()) 
     {
         std::cerr << "Error: Could not open file." << std::endl;

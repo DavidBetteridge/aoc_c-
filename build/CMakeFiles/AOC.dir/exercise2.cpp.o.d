@@ -1,5 +1,5 @@
 CMakeFiles/AOC.dir/exercise2.cpp.o: \
-  /Users/davidbetteridge/helloworld/exercise2.cpp \
+  /Users/davidbetteridge/aoc_c++/exercise2.cpp \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/iostream \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__config \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__config_site \
@@ -786,5 +786,5 @@ CMakeFiles/AOC.dir/exercise2.cpp.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/unistd.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/fstream \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/filesystem \
-  /Users/davidbetteridge/helloworld/exercise2.hpp \
-  /Users/davidbetteridge/helloworld/exercise.hpp
+  /Users/davidbetteridge/aoc_c++/exercise2.hpp \
+  /Users/davidbetteridge/aoc_c++/exercise.hpp

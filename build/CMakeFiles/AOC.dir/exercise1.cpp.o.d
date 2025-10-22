@@ -1,5 +1,5 @@
 CMakeFiles/AOC.dir/exercise1.cpp.o: \
-  /Users/davidbetteridge/helloworld/exercise1.cpp \
+  /Users/davidbetteridge/aoc_c++/exercise1.cpp \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/iostream \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__config \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__config_site \
@@ -794,5 +794,5 @@ CMakeFiles/AOC.dir/exercise1.cpp.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/inner_product.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/iota.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/partial_sum.h \
-  /Users/davidbetteridge/helloworld/exercise1.hpp \
-  /Users/davidbetteridge/helloworld/exercise.hpp
+  /Users/davidbetteridge/aoc_c++/exercise1.hpp \
+  /Users/davidbetteridge/aoc_c++/exercise.hpp

@@ -1,5 +1,5 @@
-CMakeFiles/AOC.dir/main.cpp.o: /Users/davidbetteridge/helloworld/main.cpp \
-  /Users/davidbetteridge/helloworld/exercise1.hpp \
+CMakeFiles/AOC.dir/main.cpp.o: /Users/davidbetteridge/aoc_c++/main.cpp \
+  /Users/davidbetteridge/aoc_c++/exercise1.hpp \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/string \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/max.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/comp.h \
@@ -637,5 +637,5 @@ CMakeFiles/AOC.dir/main.cpp.o: /Users/davidbetteridge/helloworld/main.cpp \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/execution \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_execution_policy.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/bit \
-  /Users/davidbetteridge/helloworld/exercise.hpp \
-  /Users/davidbetteridge/helloworld/exercise2.hpp
+  /Users/davidbetteridge/aoc_c++/exercise.hpp \
+  /Users/davidbetteridge/aoc_c++/exercise2.hpp

@@ -43,7 +43,7 @@ events:
       - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29/"
       - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts/"
       - "/Users/davidbetteridge/dotnet/"
-      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts/"
+      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "/Users/davidbetteridge/google-cloud-sdk/bin/uname"
       - "/opt/homebrew/opt/openjdk@17/bin/uname"
@@ -81,7 +81,7 @@ events:
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
         - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts"
         - "/Users/davidbetteridge/dotnet"
-        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts"
+        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/davidbetteridge/.dotnet/tools"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
@@ -138,7 +138,7 @@ events:
       - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29/"
       - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts/"
       - "/Users/davidbetteridge/dotnet/"
-      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts/"
+      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "/Users/davidbetteridge/google-cloud-sdk/bin/gmake"
       - "/opt/homebrew/opt/openjdk@17/bin/gmake"
@@ -163,7 +163,7 @@ events:
       - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29/gmake"
       - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts/gmake"
       - "/Users/davidbetteridge/dotnet/gmake"
-      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts/gmake"
+      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts/gmake"
       - "/Users/davidbetteridge/google-cloud-sdk/bin/make"
       - "/opt/homebrew/opt/openjdk@17/bin/make"
       - "/opt/homebrew/bin/make"
@@ -200,7 +200,7 @@ events:
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
         - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts"
         - "/Users/davidbetteridge/dotnet"
-        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts"
+        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/davidbetteridge/.dotnet/tools"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
@@ -255,7 +255,7 @@ events:
       - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29/"
       - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts/"
       - "/Users/davidbetteridge/dotnet/"
-      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts/"
+      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "/Users/davidbetteridge/google-cloud-sdk/bin/cc"
       - "/opt/homebrew/opt/openjdk@17/bin/cc"
@@ -293,7 +293,7 @@ events:
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
         - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts"
         - "/Users/davidbetteridge/dotnet"
-        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts"
+        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/davidbetteridge/.dotnet/tools"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
@@ -352,7 +352,7 @@ events:
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
         - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts"
         - "/Users/davidbetteridge/dotnet"
-        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts"
+        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/davidbetteridge/.dotnet/tools"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
@@ -378,7 +378,7 @@ events:
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
       
       The C compiler identification is AppleClang, found in:
-        /Users/davidbetteridge/helloworld/build/CMakeFiles/4.1.2/CompilerIdC/a.out
+        /Users/davidbetteridge/aoc_c++/build/CMakeFiles/4.1.2/CompilerIdC/a.out
       
   -
     kind: "message-v1"
@@ -464,7 +464,7 @@ events:
       - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29/"
       - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts/"
       - "/Users/davidbetteridge/dotnet/"
-      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts/"
+      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts/"
     found: "/usr/bin/ar"
     search_context:
       ENV{PATH}:
@@ -494,7 +494,7 @@ events:
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
         - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts"
         - "/Users/davidbetteridge/dotnet"
-        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts"
+        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/davidbetteridge/.dotnet/tools"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
@@ -543,7 +543,7 @@ events:
       - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29/"
       - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts/"
       - "/Users/davidbetteridge/dotnet/"
-      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts/"
+      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts/"
     found: "/usr/bin/ranlib"
     search_context:
       ENV{PATH}:
@@ -573,7 +573,7 @@ events:
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
         - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts"
         - "/Users/davidbetteridge/dotnet"
-        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts"
+        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/davidbetteridge/.dotnet/tools"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
@@ -622,7 +622,7 @@ events:
       - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29/"
       - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts/"
       - "/Users/davidbetteridge/dotnet/"
-      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts/"
+      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts/"
     found: "/usr/bin/strip"
     search_context:
       ENV{PATH}:
@@ -652,7 +652,7 @@ events:
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
         - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts"
         - "/Users/davidbetteridge/dotnet"
-        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts"
+        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/davidbetteridge/.dotnet/tools"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
@@ -701,7 +701,7 @@ events:
       - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29/"
       - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts/"
       - "/Users/davidbetteridge/dotnet/"
-      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts/"
+      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts/"
     found: "/usr/bin/ld"
     search_context:
       ENV{PATH}:
@@ -731,7 +731,7 @@ events:
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
         - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts"
         - "/Users/davidbetteridge/dotnet"
-        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts"
+        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/davidbetteridge/.dotnet/tools"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
@@ -780,7 +780,7 @@ events:
       - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29/"
       - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts/"
       - "/Users/davidbetteridge/dotnet/"
-      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts/"
+      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts/"
     found: "/usr/bin/nm"
     search_context:
       ENV{PATH}:
@@ -810,7 +810,7 @@ events:
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
         - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts"
         - "/Users/davidbetteridge/dotnet"
-        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts"
+        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/davidbetteridge/.dotnet/tools"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
@@ -859,7 +859,7 @@ events:
       - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29/"
       - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts/"
       - "/Users/davidbetteridge/dotnet/"
-      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts/"
+      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts/"
     found: "/usr/bin/objdump"
     search_context:
       ENV{PATH}:
@@ -889,7 +889,7 @@ events:
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
         - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts"
         - "/Users/davidbetteridge/dotnet"
-        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts"
+        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/davidbetteridge/.dotnet/tools"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
@@ -938,7 +938,7 @@ events:
       - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29/"
       - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts/"
       - "/Users/davidbetteridge/dotnet/"
-      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts/"
+      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "/usr/bin/objcopy"
       - "/Users/davidbetteridge/google-cloud-sdk/bin/objcopy"
@@ -963,7 +963,7 @@ events:
       - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29/objcopy"
       - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts/objcopy"
       - "/Users/davidbetteridge/dotnet/objcopy"
-      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts/objcopy"
+      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts/objcopy"
     found: false
     search_context:
       ENV{PATH}:
@@ -993,7 +993,7 @@ events:
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
         - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts"
         - "/Users/davidbetteridge/dotnet"
-        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts"
+        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/davidbetteridge/.dotnet/tools"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
@@ -1042,7 +1042,7 @@ events:
       - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29/"
       - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts/"
       - "/Users/davidbetteridge/dotnet/"
-      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts/"
+      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "/usr/bin/readelf"
       - "/Users/davidbetteridge/google-cloud-sdk/bin/readelf"
@@ -1067,7 +1067,7 @@ events:
       - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29/readelf"
       - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts/readelf"
       - "/Users/davidbetteridge/dotnet/readelf"
-      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts/readelf"
+      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts/readelf"
     found: false
     search_context:
       ENV{PATH}:
@@ -1097,7 +1097,7 @@ events:
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
         - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts"
         - "/Users/davidbetteridge/dotnet"
-        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts"
+        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/davidbetteridge/.dotnet/tools"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
@@ -1146,7 +1146,7 @@ events:
       - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29/"
       - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts/"
       - "/Users/davidbetteridge/dotnet/"
-      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts/"
+      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "/usr/bin/dlltool"
       - "/Users/davidbetteridge/google-cloud-sdk/bin/dlltool"
@@ -1171,7 +1171,7 @@ events:
       - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29/dlltool"
       - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts/dlltool"
       - "/Users/davidbetteridge/dotnet/dlltool"
-      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts/dlltool"
+      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts/dlltool"
     found: false
     search_context:
       ENV{PATH}:
@@ -1201,7 +1201,7 @@ events:
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
         - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts"
         - "/Users/davidbetteridge/dotnet"
-        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts"
+        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/davidbetteridge/.dotnet/tools"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
@@ -1250,7 +1250,7 @@ events:
       - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29/"
       - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts/"
       - "/Users/davidbetteridge/dotnet/"
-      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts/"
+      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "/usr/bin/addr2line"
       - "/Users/davidbetteridge/google-cloud-sdk/bin/addr2line"
@@ -1275,7 +1275,7 @@ events:
       - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29/addr2line"
       - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts/addr2line"
       - "/Users/davidbetteridge/dotnet/addr2line"
-      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts/addr2line"
+      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts/addr2line"
     found: false
     search_context:
       ENV{PATH}:
@@ -1305,7 +1305,7 @@ events:
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
         - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts"
         - "/Users/davidbetteridge/dotnet"
-        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts"
+        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/davidbetteridge/.dotnet/tools"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
@@ -1354,7 +1354,7 @@ events:
       - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29/"
       - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts/"
       - "/Users/davidbetteridge/dotnet/"
-      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts/"
+      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "/usr/bin/tapi"
       - "/Users/davidbetteridge/google-cloud-sdk/bin/tapi"
@@ -1379,7 +1379,7 @@ events:
       - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29/tapi"
       - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts/tapi"
       - "/Users/davidbetteridge/dotnet/tapi"
-      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts/tapi"
+      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts/tapi"
     found: false
     search_context:
       ENV{PATH}:
@@ -1409,7 +1409,7 @@ events:
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
         - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts"
         - "/Users/davidbetteridge/dotnet"
-        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts"
+        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/davidbetteridge/.dotnet/tools"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
@@ -1471,7 +1471,7 @@ events:
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
         - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts"
         - "/Users/davidbetteridge/dotnet"
-        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts"
+        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/davidbetteridge/.dotnet/tools"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
@@ -1530,7 +1530,7 @@ events:
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
         - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts"
         - "/Users/davidbetteridge/dotnet"
-        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts"
+        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/davidbetteridge/.dotnet/tools"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
@@ -1556,7 +1556,7 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
       
       The CXX compiler identification is AppleClang, found in:
-        /Users/davidbetteridge/helloworld/build/CMakeFiles/4.1.2/CompilerIdCXX/a.out
+        /Users/davidbetteridge/aoc_c++/build/CMakeFiles/4.1.2/CompilerIdCXX/a.out
       
   -
     kind: "message-v1"
@@ -1642,7 +1642,7 @@ events:
       - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29/"
       - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts/"
       - "/Users/davidbetteridge/dotnet/"
-      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts/"
+      - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "/Users/davidbetteridge/google-cloud-sdk/bin/install_name_tool"
       - "/opt/homebrew/opt/openjdk@17/bin/install_name_tool"
@@ -1680,7 +1680,7 @@ events:
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
         - "/Users/davidbetteridge/Library/Application Support/JetBrains/Toolbox/scripts"
         - "/Users/davidbetteridge/dotnet"
-        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.0-darwin-arm64/bundled/scripts/noConfigScripts"
+        - "/Users/davidbetteridge/.vscode/extensions/ms-python.debugpy-2025.14.1-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/davidbetteridge/.dotnet/tools"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
         - "/Users/davidbetteridge/Personal/roclang/roc_nightly-macos_apple_silicon-2024-10-25-06996d88f29"
@@ -1696,8 +1696,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "/Users/davidbetteridge/helloworld/build/CMakeFiles/CMakeScratch/TryCompile-g9VQPM"
-      binary: "/Users/davidbetteridge/helloworld/build/CMakeFiles/CMakeScratch/TryCompile-g9VQPM"
+      source: "/Users/davidbetteridge/aoc_c++/build/CMakeFiles/CMakeScratch/TryCompile-vddPsV"
+      binary: "/Users/davidbetteridge/aoc_c++/build/CMakeFiles/CMakeScratch/TryCompile-vddPsV"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -1709,18 +1709,18 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/Users/davidbetteridge/helloworld/build/CMakeFiles/CMakeScratch/TryCompile-g9VQPM'
+        Change Dir: '/Users/davidbetteridge/aoc_c++/build/CMakeFiles/CMakeScratch/TryCompile-vddPsV'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_38e81/fast
-        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_38e81.dir/build.make CMakeFiles/cmTC_38e81.dir/build
-        Building C object CMakeFiles/cmTC_38e81.dir/CMakeCCompilerABI.c.o
-        /usr/bin/cc   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_38e81.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_38e81.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_38e81.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_d4d31/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_d4d31.dir/build.make CMakeFiles/cmTC_d4d31.dir/build
+        Building C object CMakeFiles/cmTC_d4d31.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_d4d31.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_d4d31.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_d4d31.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
         Apple clang version 17.0.0 (clang-1700.0.13.5)
         Target: arm64-apple-darwin24.6.0
         Thread model: posix
         InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
         clang: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
-         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=15.5 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/davidbetteridge/helloworld/build/CMakeFiles/CMakeScratch/TryCompile-g9VQPM -target-linker-version 1167.5 -v -fcoverage-compilation-dir=/Users/davidbetteridge/helloworld/build/CMakeFiles/CMakeScratch/TryCompile-g9VQPM -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_38e81.dir/CMakeCCompilerABI.c.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_38e81.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -Wno-reserved-identifier -Wno-gnu-folding-constant -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_38e81.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=15.5 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/davidbetteridge/aoc_c++/build/CMakeFiles/CMakeScratch/TryCompile-vddPsV -target-linker-version 1167.5 -v -fcoverage-compilation-dir=/Users/davidbetteridge/aoc_c++/build/CMakeFiles/CMakeScratch/TryCompile-vddPsV -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_d4d31.dir/CMakeCCompilerABI.c.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_d4d31.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -Wno-reserved-identifier -Wno-gnu-folding-constant -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_d4d31.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
         clang -cc1 version 17.0.0 (clang-1700.0.13.5) default target arm64-apple-darwin24.6.0
         ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include"
         ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks"
@@ -1733,13 +1733,13 @@ events:
          /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include
          /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)
         End of search list.
-        Linking C executable cmTC_38e81
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_38e81.dir/link.txt --verbose=1
+        Linking C executable cmTC_d4d31
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d4d31.dir/link.txt --verbose=1
         Apple clang version 17.0.0 (clang-1700.0.13.5)
         Target: arm64-apple-darwin24.6.0
         Thread model: posix
         InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
-         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 15.0.0 15.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_38e81 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_38e81.dir/CMakeCCompilerABI.c.o -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 15.0.0 15.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_d4d31 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_d4d31.dir/CMakeCCompilerABI.c.o -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a
         @(#)PROGRAM:ld PROJECT:ld-1167.5
         BUILD 01:45:05 Apr 30 2025
         configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em
@@ -1752,7 +1752,7 @@ events:
         	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/swift
         Framework search paths:
         	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks
-        /usr/bin/cc  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -v -Wl,-v CMakeFiles/cmTC_38e81.dir/CMakeCCompilerABI.c.o -o cmTC_38e81
+        /usr/bin/cc  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -v -Wl,-v CMakeFiles/cmTC_d4d31.dir/CMakeCCompilerABI.c.o -o cmTC_d4d31
         
       exitCode: 0
   -
@@ -1796,18 +1796,18 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/Users/davidbetteridge/helloworld/build/CMakeFiles/CMakeScratch/TryCompile-g9VQPM']
+        ignore line: [Change Dir: '/Users/davidbetteridge/aoc_c++/build/CMakeFiles/CMakeScratch/TryCompile-vddPsV']
         ignore line: []
-        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_38e81/fast]
-        ignore line: [/Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_38e81.dir/build.make CMakeFiles/cmTC_38e81.dir/build]
-        ignore line: [Building C object CMakeFiles/cmTC_38e81.dir/CMakeCCompilerABI.c.o]
-        ignore line: [/usr/bin/cc   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_38e81.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_38e81.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_38e81.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_d4d31/fast]
+        ignore line: [/Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_d4d31.dir/build.make CMakeFiles/cmTC_d4d31.dir/build]
+        ignore line: [Building C object CMakeFiles/cmTC_d4d31.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_d4d31.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_d4d31.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_d4d31.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
         ignore line: [Apple clang version 17.0.0 (clang-1700.0.13.5)]
         ignore line: [Target: arm64-apple-darwin24.6.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
         ignore line: [clang: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
-        ignore line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=15.5 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/davidbetteridge/helloworld/build/CMakeFiles/CMakeScratch/TryCompile-g9VQPM -target-linker-version 1167.5 -v -fcoverage-compilation-dir=/Users/davidbetteridge/helloworld/build/CMakeFiles/CMakeScratch/TryCompile-g9VQPM -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_38e81.dir/CMakeCCompilerABI.c.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_38e81.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -Wno-reserved-identifier -Wno-gnu-folding-constant -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_38e81.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=15.5 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/davidbetteridge/aoc_c++/build/CMakeFiles/CMakeScratch/TryCompile-vddPsV -target-linker-version 1167.5 -v -fcoverage-compilation-dir=/Users/davidbetteridge/aoc_c++/build/CMakeFiles/CMakeScratch/TryCompile-vddPsV -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_d4d31.dir/CMakeCCompilerABI.c.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_d4d31.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -Wno-reserved-identifier -Wno-gnu-folding-constant -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_d4d31.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
         ignore line: [clang -cc1 version 17.0.0 (clang-1700.0.13.5) default target arm64-apple-darwin24.6.0]
         ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include"]
         ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks"]
@@ -1820,13 +1820,13 @@ events:
         ignore line: [ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include]
         ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)]
         ignore line: [End of search list.]
-        ignore line: [Linking C executable cmTC_38e81]
-        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_38e81.dir/link.txt --verbose=1]
+        ignore line: [Linking C executable cmTC_d4d31]
+        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d4d31.dir/link.txt --verbose=1]
         ignore line: [Apple clang version 17.0.0 (clang-1700.0.13.5)]
         ignore line: [Target: arm64-apple-darwin24.6.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
-        link line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 15.0.0 15.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_38e81 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_38e81.dir/CMakeCCompilerABI.c.o -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
+        link line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 15.0.0 15.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_d4d31 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_d4d31.dir/CMakeCCompilerABI.c.o -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
           arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld] ==> ignore
           arg [-demangle] ==> ignore
           arg [-lto_library] ==> ignore, skip following value
@@ -1843,12 +1843,12 @@ events:
           arg [-mllvm] ==> ignore
           arg [-enable-linkonceodr-outlining] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_38e81] ==> ignore
+          arg [cmTC_d4d31] ==> ignore
           arg [-L/usr/local/lib] ==> dir [/usr/local/lib]
           arg [-search_paths_first] ==> ignore
           arg [-headerpad_max_install_names] ==> ignore
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_38e81.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [CMakeFiles/cmTC_d4d31.dir/CMakeCCompilerABI.c.o] ==> ignore
           arg [-lSystem] ==> lib [System]
           arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a] ==> lib [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
         linker tool for 'C': /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld
@@ -1891,8 +1891,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/Users/davidbetteridge/helloworld/build/CMakeFiles/CMakeScratch/TryCompile-q1fux5"
-      binary: "/Users/davidbetteridge/helloworld/build/CMakeFiles/CMakeScratch/TryCompile-q1fux5"
+      source: "/Users/davidbetteridge/aoc_c++/build/CMakeFiles/CMakeScratch/TryCompile-4fuZ3S"
+      binary: "/Users/davidbetteridge/aoc_c++/build/CMakeFiles/CMakeScratch/TryCompile-4fuZ3S"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1905,19 +1905,19 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/Users/davidbetteridge/helloworld/build/CMakeFiles/CMakeScratch/TryCompile-q1fux5'
+        Change Dir: '/Users/davidbetteridge/aoc_c++/build/CMakeFiles/CMakeScratch/TryCompile-4fuZ3S'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_1542c/fast
-        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_1542c.dir/build.make CMakeFiles/cmTC_1542c.dir/build
-        Building CXX object CMakeFiles/cmTC_1542c.dir/CMakeCXXCompilerABI.cpp.o
-        /usr/bin/c++   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_1542c.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_1542c.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_1542c.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_3c55a/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_3c55a.dir/build.make CMakeFiles/cmTC_3c55a.dir/build
+        Building CXX object CMakeFiles/cmTC_3c55a.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_3c55a.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_3c55a.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_3c55a.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         Apple clang version 17.0.0 (clang-1700.0.13.5)
         Target: arm64-apple-darwin24.6.0
         Thread model: posix
         InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
         clang++: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
         ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/../include/c++/v1"
-         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=15.5 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/davidbetteridge/helloworld/build/CMakeFiles/CMakeScratch/TryCompile-q1fux5 -target-linker-version 1167.5 -v -fcoverage-compilation-dir=/Users/davidbetteridge/helloworld/build/CMakeFiles/CMakeScratch/TryCompile-q1fux5 -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_1542c.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_1542c.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -Wno-reserved-identifier -Wno-gnu-folding-constant -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_1542c.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=15.5 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/davidbetteridge/aoc_c++/build/CMakeFiles/CMakeScratch/TryCompile-4fuZ3S -target-linker-version 1167.5 -v -fcoverage-compilation-dir=/Users/davidbetteridge/aoc_c++/build/CMakeFiles/CMakeScratch/TryCompile-4fuZ3S -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_3c55a.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_3c55a.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -Wno-reserved-identifier -Wno-gnu-folding-constant -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_3c55a.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         clang -cc1 version 17.0.0 (clang-1700.0.13.5) default target arm64-apple-darwin24.6.0
         ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include"
         ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks"
@@ -1931,13 +1931,13 @@ events:
          /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include
          /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)
         End of search list.
-        Linking CXX executable cmTC_1542c
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1542c.dir/link.txt --verbose=1
+        Linking CXX executable cmTC_3c55a
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3c55a.dir/link.txt --verbose=1
         Apple clang version 17.0.0 (clang-1700.0.13.5)
         Target: arm64-apple-darwin24.6.0
         Thread model: posix
         InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
-         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 15.0.0 15.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_1542c -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_1542c.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 15.0.0 15.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_3c55a -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_3c55a.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a
         @(#)PROGRAM:ld PROJECT:ld-1167.5
         BUILD 01:45:05 Apr 30 2025
         configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em
@@ -1950,7 +1950,7 @@ events:
         	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/swift
         Framework search paths:
         	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks
-        /usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -v -Wl,-v CMakeFiles/cmTC_1542c.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_1542c
+        /usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -v -Wl,-v CMakeFiles/cmTC_3c55a.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_3c55a
         
       exitCode: 0
   -
@@ -1996,19 +1996,19 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/Users/davidbetteridge/helloworld/build/CMakeFiles/CMakeScratch/TryCompile-q1fux5']
+        ignore line: [Change Dir: '/Users/davidbetteridge/aoc_c++/build/CMakeFiles/CMakeScratch/TryCompile-4fuZ3S']
         ignore line: []
-        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_1542c/fast]
-        ignore line: [/Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_1542c.dir/build.make CMakeFiles/cmTC_1542c.dir/build]
-        ignore line: [Building CXX object CMakeFiles/cmTC_1542c.dir/CMakeCXXCompilerABI.cpp.o]
-        ignore line: [/usr/bin/c++   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_1542c.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_1542c.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_1542c.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_3c55a/fast]
+        ignore line: [/Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_3c55a.dir/build.make CMakeFiles/cmTC_3c55a.dir/build]
+        ignore line: [Building CXX object CMakeFiles/cmTC_3c55a.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_3c55a.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_3c55a.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_3c55a.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Apple clang version 17.0.0 (clang-1700.0.13.5)]
         ignore line: [Target: arm64-apple-darwin24.6.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
         ignore line: [clang++: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
         ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/../include/c++/v1"]
-        ignore line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=15.5 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/davidbetteridge/helloworld/build/CMakeFiles/CMakeScratch/TryCompile-q1fux5 -target-linker-version 1167.5 -v -fcoverage-compilation-dir=/Users/davidbetteridge/helloworld/build/CMakeFiles/CMakeScratch/TryCompile-q1fux5 -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_1542c.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_1542c.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -Wno-reserved-identifier -Wno-gnu-folding-constant -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_1542c.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=15.5 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/davidbetteridge/aoc_c++/build/CMakeFiles/CMakeScratch/TryCompile-4fuZ3S -target-linker-version 1167.5 -v -fcoverage-compilation-dir=/Users/davidbetteridge/aoc_c++/build/CMakeFiles/CMakeScratch/TryCompile-4fuZ3S -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_3c55a.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_3c55a.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -Wno-reserved-identifier -Wno-gnu-folding-constant -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_3c55a.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [clang -cc1 version 17.0.0 (clang-1700.0.13.5) default target arm64-apple-darwin24.6.0]
         ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include"]
         ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks"]
@@ -2022,13 +2022,13 @@ events:
         ignore line: [ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include]
         ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)]
         ignore line: [End of search list.]
-        ignore line: [Linking CXX executable cmTC_1542c]
-        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1542c.dir/link.txt --verbose=1]
+        ignore line: [Linking CXX executable cmTC_3c55a]
+        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3c55a.dir/link.txt --verbose=1]
         ignore line: [Apple clang version 17.0.0 (clang-1700.0.13.5)]
         ignore line: [Target: arm64-apple-darwin24.6.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
-        link line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 15.0.0 15.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_1542c -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_1542c.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
+        link line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 15.0.0 15.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_3c55a -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_3c55a.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
           arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld] ==> ignore
           arg [-demangle] ==> ignore
           arg [-lto_library] ==> ignore, skip following value
@@ -2045,12 +2045,12 @@ events:
           arg [-mllvm] ==> ignore
           arg [-enable-linkonceodr-outlining] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_1542c] ==> ignore
+          arg [cmTC_3c55a] ==> ignore
           arg [-L/usr/local/lib] ==> dir [/usr/local/lib]
           arg [-search_paths_first] ==> ignore
           arg [-headerpad_max_install_names] ==> ignore
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_1542c.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_3c55a.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lc++] ==> lib [c++]
           arg [-lSystem] ==> lib [System]
           arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a] ==> lib [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
