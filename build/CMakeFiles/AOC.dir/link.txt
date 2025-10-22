@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/AOC.dir/exercise1.cpp.o CMakeFiles/AOC.dir/exercise2.cpp.o CMakeFiles/AOC.dir/main.cpp.o -o AOC
