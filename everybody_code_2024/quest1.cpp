@@ -43,39 +43,35 @@ int part1()
 
 int part2()
 {
-    std::ifstream file("problem1b.txt");
-    if (!file.is_open())
-    {
-        std::cerr << "Error: Could not open file." << std::endl;
-        return 1;
-    }
-
-    std::string line;
-    std::getline(file, line);
-    file.close();
+    auto line = readFile("problem1b.txt");
 
     std::array<int, 4> costs = {0, 1, 3, 5};
-
 
     auto potions = 0;
 
     for(auto i = 0; i < line.length(); i+=2)
     {
-        auto lhs = (int)line[i]-(int)'A';
-        auto rhs = (int)line[i+1]-(int)'A';
+        auto lhs = line[i];
+        auto rhs = line[i+1];
 
-        if (lhs != 55)
+        auto creatures = 0;
+        auto round = 0;
+        if (lhs != 'x')
         {
-            potions += costs[lhs];
+            round += costs[(int)lhs-(int)'A'];
+            creatures++;
         }
 
-        if (rhs != 55)
+        if (rhs != 'x')
         {
-            potions += costs[rhs];
-
-            if (lhs != 55)
-                potions+=2;
+            round += costs[(int)rhs-(int)'A'];
+            creatures++;
         }
+
+        if (creatures == 2)
+            round+=1*2;
+
+        potions += round;
     }
 
 
@@ -95,27 +91,27 @@ int part3()
 
     for(auto i = 0; i < line.length(); i+=3)
     {
-        auto lhs = (int)line[i]-(int)'A';
-        auto middle = (int)line[i+1]-(int)'A';
-        auto rhs = (int)line[i+2]-(int)'A';
+        auto lhs = line[i];
+        auto middle = line[i+1];
+        auto rhs =line[i+2];
 
         auto creatures = 0;
         auto round = 0;
-        if (lhs != 55)
+        if (lhs != 'x')
         {
-            round += costs[lhs];
+            round += costs[(int)lhs-(int)'A'];
             creatures++;
         }
 
-        if (middle != 55)
+        if (middle != 'x')
         {
-            round += costs[middle];
+            round += costs[(int)middle-(int)'A'];
             creatures++;
         }
 
-        if (rhs != 55)
+        if (rhs != 'x')
         {
-            round += costs[rhs];
+            round += costs[(int)rhs-(int)'A'];
             creatures++;
         }
 
@@ -136,5 +132,5 @@ int part3()
 
 int main()
 {
-    part3();
+    part2();
 }
