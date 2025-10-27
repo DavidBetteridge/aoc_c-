@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/davidbetteridge/aoc_c++/everybody_code_2024/quest1'
+relocations:     []
+...
