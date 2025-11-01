@@ -167,7 +167,110 @@ int part2()
     return 0;
 }
 
+inline int mod(int a, int b) {
+    int ret = a % b;
+    return ret >= 0 ? ret : ret + b;
+}
+
+int part3()
+{
+    std::ifstream file("inputC.txt");
+    if (!file.is_open())
+    {
+        std::cerr << "Error: Could not open file." << std::endl;
+        return -1;
+    }
+    std::string wordsLine;
+    std::getline(file, wordsLine);
+    std::vector<std::string> words = split(wordsLine.substr(6), ",");
+
+
+    std::string sentence;
+    std::string temp;
+    auto height = 0;
+    while (std::getline(file, temp))
+    {
+        if (temp != "")
+        {
+            sentence = sentence + temp;
+            height++;
+        }
+    }
+    auto width = sentence.length() / height;
+
+    bool used[sentence.length()];
+    for (auto i = 0; i < sentence.length(); i++)
+    {
+        used[i]=false;
+    }
+
+    auto total = 0;
+    auto up = std::tuple<int,int> {0,1};
+    auto down = std::tuple<int,int> {0,-1};
+    auto left = std::tuple<int,int> {-1,0};
+    auto right = std::tuple<int,int> {1,0};
+    std::vector<std::tuple<int,int>> dirs = {up, down, left, right} ;
+
+    for(auto x = 0; x < width; x++)
+    {
+        for(auto y = 0; y < height; y++)
+        {
+            for (const auto &word : words)
+            {
+                for (const auto &dir : dirs)
+                {
+                    auto xOff = std::get<0>(dir);
+                    auto yOff = std::get<1>(dir);
+
+                    bool ok = true;
+                    for(auto o = 0; o < word.length(); o++)
+                    {
+                        auto x2 = mod(x + (o * xOff), width);
+                        auto y2 = y + (o * yOff);
+                        if (y2 >= 0 && y2 < height)
+                        {
+                            auto index = x2 + ( y2 * width );
+                            if (sentence[index] != word[o])
+                            {
+                                ok = false;
+                                break;
+                            }
+                        } 
+                        else
+                        {
+                            ok=false;
+                            break;
+                        }
+                    }
+                    if (ok)
+                    {
+                        for(auto o = 0; o < word.length(); o++)
+                        {
+                            auto x2 = mod(x + (o * xOff), width);
+                            auto y2 = y + (o * yOff);
+                            auto index = x2 + ( y2 * width );
+                            if (!used[index]) 
+                            {
+                                // std::cout << " " << sentence[index] << " " << word << std::endl;
+                                total++;
+                                used[index] = true;
+                            }
+                        }
+                    }
+                }
+
+            }
+        }
+    }
+
+
+    std::cout << " " << total << std::endl;
+
+    return 0;
+}
+
+
 int main()
 {
-    part2();
+    part3();
 }
